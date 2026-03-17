@@ -1,0 +1,23 @@
+{
+  "name": "resnet1d_loso",
+  "model": {
+    "input_channels": 256,
+    "input_length": 512,
+    "num_classes": 10,
+    "dropout": 0.2
+  },
+  "training": {
+    "batch_size": 512,
+    "epochs": 200,
+    "learning_rate": 0.001,
+    "adam_beta1": 0.9,
+    "adam_beta2": 0.999,
+    "weight_decay": 0.0001,
+    "num_subjects": 20
+  },
+  "paths": {
+    "data": "/home/maxinyi/EMG_ssl/PR_Set_v1_processed",
+    "checkpoint": "/home/maxinyi/EMG_ssl/checkpoint",
+    "result": "/home/maxinyi/EMG_ssl/result"
+  }
+}

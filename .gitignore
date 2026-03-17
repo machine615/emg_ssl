@@ -1,0 +1,10 @@
+*.npy
+
+*.pth
+*.pt
+*.ckpt
+logs/
+__pycache__/
+.claude/
+.DS_Store
+

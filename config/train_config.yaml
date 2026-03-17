@@ -1,0 +1,25 @@
+model:
+  input_channels: 256
+  input_length: 512
+  num_classes: 10
+  dropout: 0.2
+
+training:
+  batch_size: 512
+  epochs: 100
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  val_split: 0.10
+
+  # Early Stopping configuration
+  use_early_stopping: true
+  early_stopping_patience: 10
+  early_stopping_min_delta: 0.0001
+
+  # LOSO configuration
+  num_subjects: 20
+
+paths:
+  data: /home/maxinyi/EMG_ssl/PR_Set_v1_processed
+  checkpoint: /home/maxinyi/EMG_ssl/checkpoint
+  result: /home/maxinyi/EMG_ssl/result
