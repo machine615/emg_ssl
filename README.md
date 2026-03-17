@@ -1,0 +1,3 @@
+服务器数据集位置：/data/PR_Set_v1
+先在当前目录创建文件夹：PR_Set_v1_processed/
+直接运行预处理文件：preprocess_pr_dataset.py，自动保存结果到PR_Set_v1_processed/
